@@ -1,0 +1,243 @@
+<!doctype html>
+<!-- Declaração do tipo de documento HTML5 -->
+<html lang="pt-BR">
+  <!-- Define o idioma da página como português brasileiro -->
+
+  <head>
+    <!-- Início da seção head, que contém metadados -->
+    <meta charset="UTF-8" />
+    <!-- Define a codificação de caracteres como UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Configura a viewport para responsividade -->
+    <title>Netflix Clone</title>
+    <!-- Título da página exibido na aba do navegador -->
+    <link rel="stylesheet" href="catalogo.css" />
+    <!-- Link para o arquivo CSS externo -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Link para ícones Font Awesome -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Link para fonte Roboto do Google Fonts -->
+  </head>
+  <!-- Fim da seção head -->
+
+  <body>
+    <!-- Início do corpo da página -->
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+      <!-- Cabeçalho com classe navbar e id para manipulação JS -->
+      <div class="navbar-left">
+        <!-- Divisão esquerda da navbar -->
+        <img
+          class="logo"
+          src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+          alt="Netflix"
+        />
+        <!-- Logo da Netflix -->
+        <nav>
+          <!-- Elemento de navegação -->
+          <ul class="nav-links">
+            <!-- Lista não ordenada de links de navegação -->
+            <li>
+              <a href="https://www.alura.com.br/" class="active">Início</a>
+            </li>
+            <!-- Link para Início, ativo -->
+            <li><a href="https://www.alura.com.br/">Séries</a></li>
+            <!-- Link para Séries -->
+            <li><a href="https://www.alura.com.br/">Filmes</a></li>
+            <!-- Link para Filmes -->
+            <li><a href="https://www.alura.com.br/">Jogos</a></li>
+            <!-- Link para Jogos -->
+            <li><a href="https://www.alura.com.br/">Bombando</a></li>
+            <!-- Link para Bombando -->
+            <li><a href="https://www.alura.com.br/">Minha lista</a></li>
+            <!-- Link para Minha lista -->
+            <li><a href="https://www.alura.com.br/">Melhores da Alura</a></li>
+            <!-- Link para Melhores da Alura -->
+          </ul>
+          <!-- Fim da lista de links -->
+        </nav>
+        <!-- Fim da navegação -->
+      </div>
+      <!-- Fim da divisão esquerda -->
+      <div class="navbar-right">
+        <!-- Divisão direita da navbar -->
+        <i class="fas fa-search icon"></i>
+        <!-- Ícone de busca -->
+        <a href="../index.html" class="kids-link">Seu nome</a>
+        <!-- Link para perfil -->
+        <div class="nav-notification">
+          <!-- Divisão para notificações -->
+          <i class="fas fa-bell icon"></i>
+          <!-- Ícone de sino -->
+          <span class="notification-badge">42</span>
+          <!-- Badge com número de notificações -->
+        </div>
+        <!-- Fim das notificações -->
+        <a
+          href="../index.html"
+          class="profile-menu"
+          style="text-decoration: none; color: inherit"
+        >
+          <!-- Link para menu de perfil -->
+          <img
+            class="profile-icon"
+            src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
+            alt="Profile"
+          />
+          <!-- Ícone de perfil -->
+          <i
+            class="fas fa-caret-down icon"
+            style="font-size: 14px; margin-left: 5px"
+          ></i>
+          <!-- Ícone de seta para baixo -->
+        </a>
+        <!-- Fim do link de perfil -->
+      </div>
+      <!-- Fim da divisão direita -->
+    </header>
+    <!-- Fim do cabeçalho -->
+
+    <!-- Sliders Container -->
+    <main class="sliders-container" id="main-content">
+      <!-- Conteúdo principal onde os sliders serão injetados pelo JS -->
+      <!-- Javascript will inject the rows here -->
+      <!-- Comentário indicando que o JS injetará as linhas aqui -->
+    </main>
+    <!-- Fim do conteúdo principal -->
+
+    <!-- Footer -->
+    <footer>
+      <!-- Rodapé da página -->
+      <div class="footer-content">
+        <!-- Conteúdo do rodapé -->
+        <a href="https://www.alura.com.br/" target="_blank">
+          <!-- Link para Alura, abre em nova aba -->
+          <p>Imersão Alura AI</p>
+          <!-- Texto do link -->
+        </a>
+        <!-- Fim do link -->
+        <ul class="footer-links">
+          <!-- Lista de links do rodapé -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Perguntas frequentes</a
+            >
+          </li>
+          <!-- Link para Perguntas frequentes -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Centro de ajuda</a
+            >
+          </li>
+          <!-- Link para Centro de ajuda -->
+          <li><a href="https://www.alura.com.br/" target="_blank">Conta</a></li>
+          <!-- Link para Conta -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank">Imprensa</a>
+          </li>
+          <!-- Link para Imprensa -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Relações com investidores</a
+            >
+          </li>
+          <!-- Link para Relações com investidores -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank">Carreiras</a>
+          </li>
+          <!-- Link para Carreiras -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Formas de assistir</a
+            >
+          </li>
+          <!-- Link para Formas de assistir -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Termos de uso</a
+            >
+          </li>
+          <!-- Link para Termos de uso -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank">Privacidade</a>
+          </li>
+          <!-- Link para Privacidade -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Preferências de cookies</a
+            >
+          </li>
+          <!-- Link para Preferências de cookies -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Informações corporativas</a
+            >
+          </li>
+          <!-- Link para Informações corporativas -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Entre em contato</a
+            >
+          </li>
+          <!-- Link para Entre em contato -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Teste de velocidade</a
+            >
+          </li>
+          <!-- Link para Teste de velocidade -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Avisos legais</a
+            >
+          </li>
+          <!-- Link para Avisos legais -->
+          <li>
+            <a href="https://www.alura.com.br/" target="_blank"
+              >Só na Netflix</a
+            >
+          </li>
+          <!-- Link para Só na Netflix -->
+        </ul>
+        <!-- Fim da lista de links -->
+      </div>
+      <!-- Fim do conteúdo do rodapé -->
+    </footer>
+    <!-- Fim do rodapé -->
+
+    <script>
+      // Recupera e exibe o perfil ativo no carregamento da página
+      document.addEventListener("DOMContentLoaded", function () {
+        const activeProfileData = localStorage.getItem("activeProfile");
+
+        if (activeProfileData) {
+          const profile = JSON.parse(activeProfileData);
+
+          // Atualiza o nome do perfil
+          const profileNameLink = document.querySelector(".kids-link");
+          if (profileNameLink) {
+            profileNameLink.textContent = profile.name;
+          }
+
+          // Atualiza a imagem do perfil na navbar
+          const profileIcon = document.querySelector(".profile-icon");
+          if (profileIcon) {
+            profileIcon.src = profile.image;
+            profileIcon.alt = profile.name;
+          }
+        }
+      });
+    </script>
+
+    <script type="module" src="js/main.js"></script>
+    <!-- Script principal, tipo module para ES6 -->
+  </body>
+  <!-- Fim do corpo -->
+</html>
+<!-- Fim do documento HTML -->

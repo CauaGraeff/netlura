@@ -1,0 +1,242 @@
+/* Reset básico: remove margens e espaçamentos padrão dos navegadores
+   e define box-sizing para facilitar cálculos de largura/altura */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral do corpo da página */
+body {
+  font-family: Arial, Helvetica, sans-serif; /* Fonte limpa e legível */
+  background-color: #141414; /* Fundo escuro, inspirado na Netflix */
+  color: #fff; /* Texto branco para contraste */
+  min-height: 100vh; /* Garante altura mínima de toda a tela */
+  display: flex; /* Usa flexbox para organizar layout */
+  flex-direction: column; /* Elementos em coluna (header, main, footer) */
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease; /* Transição suave para mudança de tema */
+}
+
+/* Modo claro: fundo branco, texto escuro */
+body.light-mode {
+  background-color: #ffffff; /* Fundo branco */
+  color: #000000; /* Texto preto */
+}
+
+/* Cabeçalho */
+header {
+  background-color: #000; /* Preto sólido */
+  padding: 1rem 2rem; /* Espaçamento interno */
+  display: flex; /* Flex para alinhar título e botão */
+  justify-content: space-between; /* Título à esquerda, botão à direita */
+  align-items: center; /* Centraliza verticalmente */
+}
+
+header h1 {
+  color: #e50914; /* Vermelho característico da Netflix */
+  font-size: 1.8rem; /* Tamanho do título */
+}
+
+/* Botão de toggle do tema */
+#theme-toggle {
+  background: none; /* Sem fundo */
+  border: none; /* Sem borda */
+  color: #fff; /* Ícone branco */
+  font-size: 1.5rem; /* Tamanho do ícone */
+  cursor: pointer; /* Cursor de ponteiro */
+  transition: color 0.3s ease; /* Transição suave */
+}
+
+body.light-mode #theme-toggle {
+  color: #000; /* Ícone preto no modo claro */
+}
+
+/* Modo claro: header branco */
+body.light-mode header {
+  background-color: #f5f5f5; /* Fundo cinza claro */
+}
+
+body.light-mode header h1 {
+  color: #e50914; /* Mantém vermelho */
+}
+
+/* Modo claro: footer */
+body.light-mode footer {
+  background-color: #f5f5f5; /* Fundo cinza claro */
+  color: #333; /* Texto escuro */
+}
+
+/* Conteúdo principal */
+main {
+  flex: 1; /* Ocupa todo o espaço disponível entre header e footer */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza horizontalmente */
+  justify-content: center; /* Centraliza verticalmente */
+  text-align: center;
+}
+
+main h2 {
+  font-size: 2rem; /* Subtítulo maior */
+  margin-bottom: 2rem; /* Espaço abaixo do título */
+}
+
+/* Lista de perfis */
+ul,
+ol {
+  list-style: none;
+}
+
+.profiles {
+  list-style: none; /* Remove marcadores da lista */
+  display: flex; /* Perfis lado a lado */
+  gap: 2rem; /* Espaço entre perfis */
+}
+
+.profile {
+  cursor: pointer; /* Mostra que é clicável */
+  transition: transform 0.3s ease; /* Animação suave ao interagir */
+}
+
+/* Estilo do link que envolve o perfil */
+.profile-link {
+  text-decoration: none; /* Remove underline do link */
+  color: inherit; /* Herda a cor do texto do pai */
+  display: flex; /* Permite que figure dentro do link tenha flex */
+  flex-direction: column; /* Organiza conteúdo em coluna */
+  align-items: center; /* Centraliza horizontalmente */
+  transition: transform 0.3s ease; /* Transição suave */
+}
+
+/* Efeito de hover no link */
+.profile-link:hover {
+  transform: scale(1.05); /* Aumenta 5% ao passar mouse */
+}
+
+.profile figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza imagem e legenda */
+}
+
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 4px; /* Bordas levemente arredondadas */
+  border: 3px solid transparent; /* Borda invisível inicialmente */
+  transition: border 0.3s ease; /* Animação suave na borda */
+}
+
+/* Efeito ao passar o mouse sobre a imagem */
+.profile:hover img {
+  border-color: #ffffff; /* Borda branca de destaque */
+}
+
+.profile figcaption {
+  margin-top: 0.5rem; /* Espaço entre imagem e legenda */
+  font-size: 1rem; /* Tamanho da legenda */
+}
+
+/* Rodapé */
+footer {
+  background-color: #000; /* Preto sólido */
+  text-align: center; /* Texto centralizado */
+  padding: 1rem; /* Espaçamento interno */
+  font-size: 0.9rem; /* Texto menor */
+  color: #777; /* Cinza para contraste suave */
+}
+
+/* Responsividade */
+.profiles {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.profile {
+  min-width: 140px;
+  max-width: 180px;
+}
+
+.profile img {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+}
+
+/* A partir de 901px, mostramos os perfis horizontalmente (side-by-side). */
+@media (min-width: 901px) {
+  .profiles {
+    flex-direction: row;
+    /* Garante que a direção seja linha em telas grandes */
+  }
+}
+
+/* Regras de responsividade para tablets grandes e laptops médios */
+@media (max-width: 1024px) {
+  header {
+    padding: 1rem 1.5rem;
+    /* Ajuste de espaçamento para telas menores */
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  main h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .profiles {
+    gap: 1.5rem;
+  }
+
+  .profile figcaption {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 0 0.8rem;
+  }
+
+  header,
+  footer {
+    padding: 0.8rem;
+  }
+
+  main h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .profile {
+    min-width: 120px;
+    max-width: 140px;
+  }
+
+  .profile figcaption {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  .profiles {
+    gap: 1rem;
+  }
+
+  .profile img {
+    max-width: 120px;
+  }
+
+  .profile figcaption {
+    font-size: 0.85rem;
+  }
+}

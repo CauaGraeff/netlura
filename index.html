@@ -1,0 +1,114 @@
+<!doctype html>
+<!-- Define o tipo de documento como HTML5 -->
+<html lang="pt-br">
+  <!-- Define o idioma da página como português do Brasil -->
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Define a codificação de caracteres como UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Ajusta a página para ser responsiva em dispositivos móveis -->
+    <link rel="stylesheet" href="style.css" />
+    <script src="js/script.js" defer></script>
+    <!-- Importa o arquivo CSS externo -->
+    <title>Netflix</title>
+    <!-- Título da aba do navegador -->
+  </head>
+  <body>
+    <header>
+      <h1>Netflix</h1>
+      <!-- Cabeçalho principal da página -->
+      <button id="theme-toggle" aria-label="Alternar modo escuro/claro">
+        🌙
+      </button>
+      <!-- Botão para alternar entre dark e light mode -->
+    </header>
+
+    <main>
+      <!-- Seção principal que agrupa os perfis -->
+      <section aria-labelledby="titulo-perfis">
+        <h2 id="titulo-perfis">Quem está assistindo?</h2>
+        <!-- Subtítulo da seção -->
+
+        <!-- Lista de perfis representados como itens relacionados -->
+        <ul>
+          <li>
+            <ul class="profiles">
+              <li class="profile">
+                <!-- Link que envolve o perfil para torná-lo clicável -->
+                <a
+                  href="netflix-plataform-main/catalogo/catalogo.html"
+                  class="profile-link"
+                >
+                  <figure>
+                    <!-- Imagem do perfil com descrição detalhada para acessibilidade -->
+                    <img
+                      src="assets/perfil-1.jpg"
+                      alt="um personagem gótico em estilo stop-motion expressa uma dúvida intrigante enquanto repousa a mão no queixo em um cenário de mansão vitoriana."
+                    />
+                    <figcaption>Gustavo</figcaption>
+                    <!-- Nome do perfil -->
+                  </figure>
+                </a>
+              </li>
+
+              <!-- Perfil repetido com imagem e legenda -->
+              <li class="profile">
+                <!-- Link que envolve o perfil para torná-lo clicável -->
+                <a
+                  href="netflix-plataform-main/catalogo/catalogo.html"
+                  class="profile-link"
+                >
+                  <figure>
+                    <img
+                      src="assets/perfil-2.jpg"
+                      alt="O mesmo personagem segura delicadamente uma pequena rosa vermelha, criando um contraste poético entre a vivacidade da flor e o seu mundo melancólico."
+                    />
+                    <figcaption>Thiago</figcaption>
+                  </figure>
+                </a>
+              </li>
+
+              <!-- Perfis adicionais (repetidos) -->
+              <li class="profile">
+                <!-- Link que envolve o perfil para torná-lo clicável -->
+                <a
+                  href="netflix-plataform-main/catalogo/catalogo.html"
+                  class="profile-link"
+                >
+                  <figure>
+                    <img
+                      src="assets/perfil-3.jpg"
+                      alt="O mesmo personagem segura delicadamente uma pequena rosa vermelha, criando um contraste poético entre a vivacidade da flor e o seu mundo melancólico."
+                    />
+                    <figcaption>Guilherme</figcaption>
+                  </figure>
+                </a>
+              </li>
+
+              <li class="profile">
+                <!-- Link que envolve o perfil para torná-lo clicável -->
+                <a
+                  href="netflix-plataform-main/catalogo/catalogo.html"
+                  class="profile-link"
+                >
+                  <figure>
+                    <img
+                      src="assets/perfil-4.jpg"
+                      alt="O mesmo personagem segura delicadamente uma pequena rosa vermelha, criando um contraste poético entre a vivacidade da flor e o seu mundo melancólico."
+                    />
+                    <figcaption>Fernanda</figcaption>
+                  </figure>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Netflix Clone</p>
+      <!-- Rodapé da página -->
+    </footer>
+  </body>
+</html>
